@@ -1,0 +1,426 @@
+ *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #f8f8f8;
+        }
+ 
+        a {
+            text-decoration: none;
+        }
+ 
+        ul {
+            list-style: none;
+        }
+ 
+
+        .invólucro-pagina {
+            display: flex;
+            min-height: 100vh;
+        }
+ 
+
+
+#aside #logo span.img{
+    display: flex;
+    width: 160px;
+    height: 160px;
+    margin-bottom: 10px;
+}
+.img{
+    display: flex;
+    justify-content: center;
+    margin-left: 15px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50%;
+    width: 100%;
+}
+#aside #logo a{
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    margin-left: px;
+    
+}
+.Louie{
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+}
+#pagina{
+    display: flex;
+    flex-direction: column;
+    width: 22%;
+    height: 20vh;
+    margin: 0;
+}
+.navegacao li{
+    
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    align-items: center;
+    color: black;
+    font-size: 25px;
+    margin-left: -15px;
+}
+
+ul{
+    display: block;
+    list-style-type: disc;
+
+}
+#news{
+    display: block;
+    margin-block-start: 30vh;
+    margin-block-end:30vh;
+    font-size: 20px;
+
+}
+.form-email {
+    display: flex;
+    height: 10vh;
+}
+form .aviao{
+    height: 30vh;
+    display: flex;
+    width: 18px;
+    position: absolute;
+    left: 190px;
+    height: 15px;
+    top: 826px;
+}
+aside{
+    background-color: rgb(235, 235, 235);
+ padding-top: 3em;
+  padding-bottom: 40px;
+  padding-left: 3em;
+  padding-right: 3em;
+  width: 22%;
+  position: fixed;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow-y: hidden;
+  z-index: 1001;
+     
+}
+
+ 
+        
+.carrossel{
+    display: flex;
+    margin-top: -10.8%;
+    margin-left: 21.5%;
+    width: 22%;
+    height: 22%;
+    img{
+        object-fit: cover;
+        z-index: 2;
+    }
+}
+.sobre{
+display: flex;
+justify-content: center;
+margin-left: 64.7%;
+margin-top: -37%;
+width: 516.11;
+height: 161.95px;
+font-size: 19px;
+color: rgb(161, 160, 160);
+}
+
+.desc h1{
+    display:flex;
+    justify-content: flex-start;
+    position: absolute;
+}
+
+.grey-name{
+    color: rgb(116, 115, 115);
+    font-size: 100px;
+    width: 612.px;
+    height: 70px;
+    top: 20px;
+    opacity:20%;
+    right: 35px;
+}
+.hello{
+    display: flex;
+    justify-content: flex-start;
+    position: absolute;
+    right: 480px;
+    top: 130px;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(185, 185, 185);
+}
+.introducao{
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    margin-left: 65.8%;
+    top: 160px;
+}
+.dourado{
+    color: #ccb78f;
+}
+.assinatura{
+    display: flex;
+    justify-content: center;
+    margin-left: 45%;
+    right: 630px;
+    top: 790px;
+    font-size: 50px;
+    font-family: "Herr Von Muellerhoff", cursive;
+}
+
+.twitter{
+   display: flex;
+   justify-content: center;
+   flex-direction: row;
+   margin-left: 40%;
+
+}
+.facebook{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    margin-left: 40%;
+}
+.instagram{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-left: 40%;
+}
+.follow h2{
+    display: flex;
+    justify-content: center;
+    margin-left: 22%;
+    margin-top: 14%;
+}
+ 
+        
+        .contadores {
+            background: #222;
+            padding: 70px 0;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 16.5%;
+            
+        }
+ 
+        .counter {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+ 
+        .contador {
+            font-size: 38px;
+            font-weight: 600;
+            color: #c8a97e;
+        }
+ 
+        .counter p {
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255,255,255,0.8);
+            line-height: 1.4;
+        }
+ 
+  
+        .follow h2{
+    display: flex;
+    justify-content: center;
+    margin-left: 22%;
+    margin-top: 10%;
+}
+
+.container{
+    display: flex;
+    margin-left: 22%;
+    width: 78%;
+    justify-content: center; 
+    flex-direction: row;
+    margin-top: 5%;
+    img { width: 222px;
+    height: 200px;
+object-fit: cover;
+}
+
+}
+        .rodape {
+            background: #222;
+            color: #fff;
+            padding: 80px 0 0 0;
+            padding-left: 30%;
+        }
+ 
+        .rodape__interno {
+            width: 88%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+ 
+        .rodape__coluna {
+            flex: 1;
+            min-width: 0;
+        }
+ 
+        .rodape__coluna-titulo {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+ 
+
+        .rodape__grade-fotos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+ 
+        .rodape__foto {
+            width: 72px;
+            height: 72px;
+            background-size: cover;
+            background-position: center;
+            background-color: #444;
+            display: block;
+            transition: opacity 0.2s;
+        }
+ 
+        .rodape__foto:hover {
+            opacity: 0.75;
+        }
+ 
+        .rodape__foto--1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+        .rodape__foto--2 { background-image: url("image_2.jpg"); }
+        .rodape__foto--3 { background-image: url("image_3.jpg"); }
+        .rodape__foto--4 { background-image: url("image_4.jpg"); }
+        .rodape__foto--5 { background-image: url("image_5.jpg"); }
+        .rodape__foto--6 { background-image: url("image_6.jpg"); }
+ 
+
+        .rodape__arquivos {
+            display: flex;
+            flex-direction: column;
+        }
+ 
+        .rodape__arquivos li {
+            display: flex;
+            justify-content: space-between;
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #bbb;
+        }
+ 
+        .rodape__arquivos li span:last-child {
+            color: #fff;
+        }
+ 
+  
+        .rodape__contato {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+ 
+        .rodape__contato-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+ 
+        .rodape__contato-item i {
+            font-size: 14px;
+            color: #fff;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+ 
+        .rodape__contato-item p {
+            font-size: 13px;
+            color: #bbb;
+            line-height: 1.6;
+        }
+ 
+
+        .rodape__direitos {
+            width: 88%;
+            margin: 50px auto 0;
+            padding: 20px 0;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+ 
+
+        @media (max-width: 900px) {
+            .barra-lateral {
+                width: 200px;
+                min-width: 200px;
+                padding: 30px 20px;
+            }
+ 
+            .galeria__linha {
+                width: 94%;
+                gap: 14px;
+            }
+ 
+            .galeria__item {
+                height: 160px;
+            }
+ 
+            .rodape__interno {
+                flex-direction: column;
+                width: 90%;
+                gap: 40px;
+            }
+        }
+ 
+        @media (max-width: 650px) {
+            .invólucro-pagina {
+                flex-direction: column;
+            }
+ 
+            .barra-lateral {
+                width: 100%;
+                height: auto;
+                position: relative;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 24px 20px;
+            }
+ 
+            .barra-lateral__avatar {
+                width: 80px;
+                height: 80px;
+            }
+ 
+            .galeria__linha {
+                flex-direction: column;
+            }
+ 
+            .galeria__item {
+                height: 220px;
+            }
+        }

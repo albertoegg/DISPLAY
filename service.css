@@ -1,0 +1,346 @@
+ *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #f8f8f8;
+        }
+ 
+        a {
+            text-decoration: none;
+        }
+ 
+        ul {
+            list-style: none;
+        }
+ 
+#aside #logo span.img{
+    display: flex;
+    width: 160px;
+    height: 160px;
+    margin-bottom: 10px;
+}
+.img{
+    display: flex;
+    justify-content: center;
+    margin-left: 15px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50%;
+    width: 100%;
+}
+#aside #logo a{
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    margin-left: px;
+    
+}
+.Louie{
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+}
+#pagina{
+    display: flex;
+    flex-direction: column;
+    width: 22%;
+    height: 20vh;
+    margin: 0;
+}
+.navegacao li{
+    
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    align-items: center;
+    color: black;
+    font-size: 25px;
+    margin-left: -15px;
+}
+
+ul{
+    display: block;
+    list-style-type: disc;
+
+}
+#news{
+    display: block;
+    margin-block-start: 30vh;
+    margin-block-end:30vh;
+    font-size: 20px;
+
+}
+.form-email {
+    display: flex;
+    height: 10vh;
+}
+form .aviao{
+    height: 30vh;
+    display: flex;
+    width: 18px;
+    position: absolute;
+    left: 190px;
+    height: 15px;
+    top: 826px;
+}
+aside{
+    background-color: rgb(235, 235, 235);
+ padding-top: 3em;
+  padding-bottom: 40px;
+  padding-left: 3em;
+  padding-right: 3em;
+  width: 22%;
+  position: fixed;
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow-y: hidden;
+  z-index: 1001;
+     
+}
+.louies-servicos {
+            background-color: #c8a97e;
+            padding: 60px 80px;
+            padding-left: 30%;
+        }
+ 
+        .breadcrumb {
+            font-size: 12px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+ 
+        .breadcrumb a {
+            text-decoration: none;
+            color: #555;
+            margin-right: 10px;
+        }
+ 
+        .breadcrumb span {
+            font-weight: 700;
+            color: #000;
+        }
+ 
+        .louies-servicos h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #000;
+        }
+ 
+        /* --- Service Cards Grid --- */
+        .grade-servicos {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 80px;
+            gap: 60px 40px;
+            background: #fff;
+            padding-left: 30%;
+        }
+ 
+        .card-servico {
+            flex: 1 1 calc(33% - 40px);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+ 
+        .icone-circulo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+ 
+        .icone-circulo i {
+            font-size: 36px;
+            color: #444;
+        }
+ 
+        .card-texto h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 12px;
+        }
+ 
+        .card-texto p {
+            font-size: 14px;
+            color: #777;
+            line-height: 1.7;
+        }
+
+                .rodape {
+            background: #222;
+            color: #fff;
+            padding: 80px 0 0 0;
+            padding-left: 30%;
+        }
+ 
+        .rodape__interno {
+            width: 88%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+ 
+        .rodape__coluna {
+            flex: 1;
+            min-width: 0;
+            
+        }
+ 
+        .rodape__coluna-titulo {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+ 
+
+        .rodape__grade-fotos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+ 
+        .rodape__foto {
+            width: 72px;
+            height: 72px;
+            background-size: cover;
+            background-position: center;
+            background-color: #444;
+            display: block;
+            transition: opacity 0.2s;
+        }
+ 
+        .rodape__foto:hover {
+            opacity: 0.75;
+        }
+ 
+        .rodape__foto--1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+        .rodape__foto--2 { background-image: url("image_2.jpg"); }
+        .rodape__foto--3 { background-image: url("image_3.jpg"); }
+        .rodape__foto--4 { background-image: url("image_4.jpg"); }
+        .rodape__foto--5 { background-image: url("image_5.jpg"); }
+        .rodape__foto--6 { background-image: url("image_6.jpg"); }
+ 
+
+        .rodape__arquivos {
+            display: flex;
+            flex-direction: column;
+        }
+ 
+        .rodape__arquivos li {
+            display: flex;
+            justify-content: space-between;
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #bbb;
+        }
+ 
+        .rodape__arquivos li span:last-child {
+            color: #fff;
+        }
+ 
+  
+        .rodape__contato {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+ 
+        .rodape__contato-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+ 
+        .rodape__contato-item i {
+            font-size: 14px;
+            color: #fff;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+ 
+        .rodape__contato-item p {
+            font-size: 13px;
+            color: #bbb;
+            line-height: 1.6;
+        }
+ 
+
+        .rodape__direitos {
+            width: 88%;
+            margin: 50px auto 0;
+            padding: 20px 0;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+ 
+
+        @media (max-width: 900px) {
+            .barra-lateral {
+                width: 200px;
+                min-width: 200px;
+                padding: 30px 20px;
+            }
+ 
+            .galeria__linha {
+                width: 94%;
+                gap: 14px;
+            }
+ 
+            .galeria__item {
+                height: 160px;
+            }
+ 
+            .rodape__interno {
+                flex-direction: column;
+                width: 90%;
+                gap: 40px;
+            }
+        }
+ 
+        @media (max-width: 650px) {
+            .invólucro-pagina {
+                flex-direction: column;
+            }
+ 
+            .barra-lateral {
+                width: 100%;
+                height: auto;
+                position: relative;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 24px 20px;
+            }
+ 
+            .barra-lateral__avatar {
+                width: 80px;
+                height: 80px;
+            }
+ 
+            .galeria__linha {
+                flex-direction: column;
+            }
+ 
+            .galeria__item {
+                height: 220px;
+            }
+        }

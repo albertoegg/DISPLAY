@@ -1,0 +1,430 @@
+ *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #f8f8f8;
+        }
+ 
+        a {
+            text-decoration: none;
+        }
+ 
+        ul {
+            list-style: none;
+        }
+ 
+
+        .invólucro-pagina {
+            display: flex;
+            min-height: 100vh;
+        }
+ 
+
+        .barra-lateral {
+            background-color: #f0f0f0;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 40px 30px;
+            width: 260px;
+            min-width: 260px;
+            z-index: 10;
+            overflow-y: auto;
+        }
+ 
+        
+        .barra-lateral__autor {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+ 
+        .barra-lateral__avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+            background-size: cover;
+            background-position: center;
+            flex-shrink: 0;
+        }
+ 
+        .barra-lateral__nome {
+            font-size: 20px;
+            font-weight: 700;
+            color: #000;
+            text-align: center;
+        }
+ 
+
+        .barra-lateral__navegacao {
+            margin-top: 36px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+ 
+        .barra-lateral__navegacao li a {
+            font-size: 15px;
+            font-weight: 600;
+            color: #666;
+            display: block;
+            padding: 8px 0;
+            transition: color 0.2s;
+        }
+ 
+        .barra-lateral__navegacao li a:hover {
+            color: #000;
+        }
+ 
+        .barra-lateral__navegacao li.ativo a {
+            color: #000;
+            text-decoration: underline;
+        }
+ 
+  
+        .barra-lateral__boletim {
+            text-align: center;
+            width: 100%;
+        }
+ 
+        .barra-lateral__boletim h4 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #000;
+        }
+ 
+        .formulario-boletim {
+            width: 100%;
+            display: flex;
+        }
+ 
+        .formulario-boletim input {
+            flex: 1;
+            padding: 12px 14px;
+            border: 1px solid #ddd;
+            outline: none;
+            font-size: 12px;
+            font-family: "Poppins", sans-serif;
+            min-width: 0;
+        }
+ 
+        .formulario-boletim button {
+            width: 42px;
+            border: 1px solid #ddd;
+            border-left: none;
+            background: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: background 0.2s;
+        }
+ 
+        .formulario-boletim button:hover {
+            background: #eee;
+        }
+ 
+        .formulario-boletim button i {
+            color: #888;
+            font-size: 13px;
+        }
+ 
+
+        .conteudo-principal {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+        }
+ 
+  
+        .banner-pagina {
+            background: #c8b58d;
+            padding: 60px 0;
+            text-align: center;
+        }
+ 
+        .banner-pagina__caminho {
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            color: rgba(0,0,0,0.6);
+        }
+ 
+        .banner-pagina__caminho a {
+            color: rgba(0,0,0,0.55);
+            margin-right: 8px;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+ 
+        .banner-pagina__caminho a:hover {
+            color: #000;
+        }
+ 
+        .banner-pagina__caminho span {
+            font-weight: 700;
+            color: #000;
+        }
+ 
+        .banner-pagina__titulo {
+            font-size: 38px;
+            font-weight: 700;
+            color: #000;
+        }
+ 
+  
+        .galeria {
+            background: #fff;
+            padding: 50px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            flex: 1;
+        }
+ 
+        .galeria__linha {
+            width: 88%;
+            display: flex;
+            gap: 24px;
+        }
+ 
+        .galeria__item {
+            flex: 1;
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            background-color: #ddd; 
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+ 
+        .galeria__sobreposicao {
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.45);
+            opacity: 0;
+            transition: opacity 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 22px;
+        }
+ 
+        .galeria__item:hover .galeria__sobreposicao {
+            opacity: 1;
+        }
+ 
+        .galeria__item:hover {
+            filter: brightness(88%);
+        }
+ 
+        .galeria__sobreposicao h3 {
+            font-size: 17px;
+            font-weight: 500;
+            color: #fff;
+        }
+ 
+        .galeria__sobreposicao span {
+            margin-top: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            color: rgba(255,255,255,0.8);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+ 
+        .img1  { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+        .img2  { background-image: url("image_2.jpg"); }
+        .img3  { background-image: url("image_3.jpg"); }
+        .img4  { background-image: url("image_4.jpg"); }
+        .img5  { background-image: url("image_5.jpg"); }
+        .img6  { background-image: url("image_6.jpg"); }
+        .img7  { background-image: url("image_7.jpg.jpeg"); }
+        .img8  { background-image: url("image_8.jpg.jpeg"); }
+        .img9  { background-image: url("image_9.jpg.jpeg"); }
+        .img10 { background-image: url("image_10.jpg.jpeg"); }
+        .img11 { background-image: url("image_11.jpg.jpeg"); }
+        .img12 { background-image: url("image_12.jpg.jpeg"); }
+ 
+ 
+        .rodape {
+            background: #222;
+            color: #fff;
+            padding: 80px 0 0 0;
+        }
+ 
+        .rodape__interno {
+            width: 88%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+ 
+        .rodape__coluna {
+            flex: 1;
+            min-width: 0;
+        }
+ 
+        .rodape__coluna-titulo {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+ 
+
+        .rodape__grade-fotos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+ 
+        .rodape__foto {
+            width: 72px;
+            height: 72px;
+            background-size: cover;
+            background-position: center;
+            background-color: #444;
+            display: block;
+            transition: opacity 0.2s;
+        }
+ 
+        .rodape__foto:hover {
+            opacity: 0.75;
+        }
+ 
+        .rodape__foto--1 { background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+        .rodape__foto--2 { background-image: url("image_2.jpg"); }
+        .rodape__foto--3 { background-image: url("image_3.jpg"); }
+        .rodape__foto--4 { background-image: url("image_4.jpg"); }
+        .rodape__foto--5 { background-image: url("image_5.jpg"); }
+        .rodape__foto--6 { background-image: url("image_6.jpg"); }
+ 
+
+        .rodape__arquivos {
+            display: flex;
+            flex-direction: column;
+        }
+ 
+        .rodape__arquivos li {
+            display: flex;
+            justify-content: space-between;
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #bbb;
+        }
+ 
+        .rodape__arquivos li span:last-child {
+            color: #fff;
+        }
+ 
+  
+        .rodape__contato {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+ 
+        .rodape__contato-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+        }
+ 
+        .rodape__contato-item i {
+            font-size: 14px;
+            color: #fff;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+ 
+        .rodape__contato-item p {
+            font-size: 13px;
+            color: #bbb;
+            line-height: 1.6;
+        }
+ 
+
+        .rodape__direitos {
+            width: 88%;
+            margin: 50px auto 0;
+            padding: 20px 0;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+ 
+
+        @media (max-width: 900px) {
+            .barra-lateral {
+                width: 200px;
+                min-width: 200px;
+                padding: 30px 20px;
+            }
+ 
+            .galeria__linha {
+                width: 94%;
+                gap: 14px;
+            }
+ 
+            .galeria__item {
+                height: 160px;
+            }
+ 
+            .rodape__interno {
+                flex-direction: column;
+                width: 90%;
+                gap: 40px;
+            }
+        }
+ 
+        @media (max-width: 650px) {
+            .invólucro-pagina {
+                flex-direction: column;
+            }
+ 
+            .barra-lateral {
+                width: 100%;
+                height: auto;
+                position: relative;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 24px 20px;
+            }
+ 
+            .barra-lateral__avatar {
+                width: 80px;
+                height: 80px;
+            }
+ 
+            .galeria__linha {
+                flex-direction: column;
+            }
+ 
+            .galeria__item {
+                height: 220px;
+            }
+        }
